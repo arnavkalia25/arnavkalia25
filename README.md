@@ -21,3 +21,19 @@
 
 - GitHub: [@arnavkalia25](https://github.com/arnavkalia25)
 - LeetCode: [Arnav Kalia](https://leetcode.com/u/ArnavKalia/)
+
+<h2 align="center">🛠️ Languages and Tools</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,cpp,pytorch,sklearn,fastapi,streamlit,opencv,git,github,vscode" />
+</p>
+
+<h2 align="center">🤖 Generative AI & Machine Learning</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/ChromaDB-6C47FF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LLMs-0A66C2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RAG-00897B?style=for-the-badge" />
+</p>
