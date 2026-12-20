@@ -3,9 +3,11 @@
 </p>
 
 <br/>
-# Hi 👋, I'm Arnav Kalia
+<h1 align="center">Hi 👋, I'm Arnav Kalia</h1>
 
-### AI/ML Developer | Computer Science Undergraduate
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00C8FF&center=true&vCenter=true&width=650&lines=AI%2FML+Developer;Generative+AI+Enthusiast;Python+Developer;Building+RAG+Applications;Computer+Science+Undergraduate" />
+</p>
 
 💻 Passionate about Artificial Intelligence, Machine Learning, Deep Learning and Generative AI.
 
