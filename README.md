@@ -17,10 +17,17 @@
 - 🚀 Interested in solving real-world problems using technology
 - 💬 Ask me about Python, Machine Learning, PyTorch and LangChain
 
-### 🔗 Connect With Me
 
-- GitHub: [@arnavkalia25](https://github.com/arnavkalia25)
-- LeetCode: [Arnav Kalia](https://leetcode.com/u/ArnavKalia/)
+<h2 align="center">🤝 Connect With Me</h2>
+
+<p align="center">
+  <a href="mailto:arnavkalia25@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/arnav-kalia-3b739a371/skills/edit/forms/new/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
 <h2 align="center">🛠️ Languages and Tools</h2>
 
