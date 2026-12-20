@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="banner.png" width="100%" alt="Arnav Kalia - AI/ML Developer"/>
+</p>
+
+<br/>
+
 # Hi 👋, I'm Arnav Kalia
 
 ### AI/ML Developer | Computer Science Undergraduate
