@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi 👋, I'm Arnav Kalia
 
-<!--
-**arnavkalia25/arnavkalia25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI/ML Developer | Computer Science Undergraduate
 
-Here are some ideas to get you started:
+💻 Passionate about Artificial Intelligence, Machine Learning, Deep Learning and Generative AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 B.Tech Computer Science Engineering (2024–2028)
+- 🤖 Building AI/ML and Generative AI projects
+- 📚 Currently learning LLMs, RAG and Advanced Deep Learning
+- 🚀 Interested in solving real-world problems using technology
+- 💬 Ask me about Python, Machine Learning, PyTorch and LangChain
+
+### 🔗 Connect With Me
+
+- GitHub: [@arnavkalia25](https://github.com/arnavkalia25)
+- LeetCode: [Arnav Kalia](https://leetcode.com/u/ArnavKalia/)
