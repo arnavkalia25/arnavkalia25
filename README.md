@@ -3,7 +3,6 @@
 </p>
 
 <br/>
-
 # Hi 👋, I'm Arnav Kalia
 
 ### AI/ML Developer | Computer Science Undergraduate
