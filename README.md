@@ -2,6 +2,10 @@
   <img src="banner.png" width="100%" alt="Arnav Kalia - AI/ML Developer"/>
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=arnavkalia25&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
+</p>
+
 <br/>
 <h1 align="center">Hi 👋, I'm Arnav Kalia</h1>
 
