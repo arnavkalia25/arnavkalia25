@@ -1,6 +1,5 @@
-<p align="center">
-  <img src="banner.png" width="100%" alt="Arnav Kalia - AI/ML Developer"/>
-</p>
+<img src="assets/header.svg" width="100%"
+     alt="Arnav Kalia - AI/ML Developer"/>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=arnavkalia25&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
