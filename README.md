@@ -36,6 +36,32 @@
 
 <h2 align="center">🛠️ Languages and Tools</h2>
 
+<h3 align="center">💻 Programming Languages</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,cpp,js" />
+</p>
+
+<h3 align="center">🤖 AI & Machine Learning</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=pytorch,sklearn,opencv" />
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+  <img src="https://img.shields.io/badge/YOLO-111827?style=for-the-badge"/>
+</p>
+
+<h3 align="center">🧠 Generative AI & RAG</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/ChromaDB-6C47FF?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge"/>
+</p>
+
+<h3 align="center">⚙️ Backend & Developer Tools</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,git,github,vscode,docker" />
+</p>
+<hr/>
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,cpp,pytorch,sklearn,fastapi,streamlit,opencv,git,github,vscode" />
 </p>
